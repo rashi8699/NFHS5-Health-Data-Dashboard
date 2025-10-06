@@ -1,0 +1,16 @@
+# Ignore Python cache and checkpoints
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Ignore environment folders
+venv/
+.env/
+
+# Ignore dataset folder (if exists)
+data/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
